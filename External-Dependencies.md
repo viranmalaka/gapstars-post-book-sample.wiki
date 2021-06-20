@@ -13,3 +13,4 @@ BE
 
 FE
 * AntDesing and Icons: Create UI and theming
+* React-router-dom: Browser routing
