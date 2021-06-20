@@ -5,13 +5,13 @@
 
 ### main component hierarchy
 
-- App
-  - MainRouter
-    - withSelectedImages(AllPhotos)
-      - ImageCard
-    - withSelectedImages(SelectedPhotos)
-      - ImageCard
-      - ImageSequenceTable
+- `App`
+  - `MainRouter`
+    - `withSelectedImages(AllPhotos)`
+      - `ImageCard`
+    - `withSelectedImages(SelectedPhotos)`
+      - `ImageCard`
+      - `ImageSequenceTable`
 
 - `App`: Bootstrap the ReactJS application
 - `MainRouter`: Define all the routes and the redirections
