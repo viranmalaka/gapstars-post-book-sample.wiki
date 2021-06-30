@@ -12,5 +12,4 @@ BE
 * cors: enabled cors on the server
 
 FE
-* AntDesing and Icons: Create UI and theming
 * React-router-dom: Browser routing
